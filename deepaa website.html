@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fitness Pro Gym</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>Fitness Pro</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#trainers">Trainers</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home">
+    <div class="overlay">
+        <h1>Transform Your Body</h1>
+        <p>Push Harder Than Yesterday If You Want A Different Tomorrow</p>
+        <a href="#membership" class="btn">Join Now</a>
+    </div>
+</section>
+
+<section id="programs" class="section">
+    <h2>Our Programs</h2>
+    <div class="program-cards">
+        <div class="card">Weight Training</div>
+        <div class="card">Cardio Training</div>
+        <div class="card">Yoga Classes</div>
+        <div class="card">CrossFit</div>
+    </div>
+</section>
+
+<section id="trainers" class="section dark-section">
+    <h2>Our Trainers</h2>
+    <div class="trainer-container">
+        <div class="trainer-card">
+            <h3>John Smith</h3>
+            <p>Strength & Conditioning Expert</p>
+        </div>
+        <div class="trainer-card">
+            <h3>Sarah Lee</h3>
+            <p>Certified Yoga Instructor</p>
+        </div>
+        <div class="trainer-card">
+            <h3>David Kumar</h3>
+            <p>Cardio Specialist</p>
+        </div>
+    </div>
+</section>
+
+<section id="schedule" class="section">
+    <h2>Class Schedule</h2>
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Morning</th>
+            <th>Evening</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>Yoga</td>
+            <td>Weight Training</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td>Cardio</td>
+            <td>CrossFit</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td>Strength</td>
+            <td>HIIT</td>
+        </tr>
+    </table>
+</section>
+
+<section class="section bmi-section">
+    <h2>BMI Calculator</h2>
+    <div class="bmi-box">
+        <input type="number" id="weight" placeholder="Weight (kg)">
+        <input type="number" id="height" placeholder="Height (cm)">
+        <button onclick="calculateBMI()">Calculate BMI</button>
+        <p id="result"></p>
+    </div>
+</section>
+
+<section id="membership" class="section dark-section">
+    <h2>Membership Signup</h2>
+    <form id="membershipForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <select required>
+            <option value="">Select Plan</option>
+            <option>Basic</option>
+            <option>Premium</option>
+            <option>Elite</option>
+        </select>
+        <button type="submit">Join Now</button>
+    </form>
+</section>
+
+<section id="contact" class="section contact-section">
+    <h2>Contact Us</h2>
+    <p>Email: fitnesspro@gmail.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
